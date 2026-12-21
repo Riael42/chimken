@@ -1,0 +1,110 @@
+{
+  "ridge_hound": {
+    "sheet": "ridge_hound.png",
+    "seed": 101,
+    "parts": {
+      "body": "boar",
+      "head": "horned",
+      "tail": "whip",
+      "legs": "stocky",
+      "appendage": "crest"
+    },
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "iron_boar": {
+    "sheet": "iron_boar.png",
+    "seed": 202,
+    "parts": {
+      "body": "strider",
+      "head": "flat",
+      "tail": "whip",
+      "legs": "stocky",
+      "appendage": "ears"
+    },
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "moss_stag": {
+    "sheet": "moss_stag.png",
+    "seed": 303,
+    "parts": {
+      "body": "hound",
+      "head": "snout",
+      "tail": "short",
+      "legs": "stocky",
+      "appendage": "crest"
+    },
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "ash_strider": {
+    "sheet": "ash_strider.png",
+    "seed": 404,
+    "parts": {
+      "body": "hound",
+      "head": "flat",
+      "tail": "none",
+      "legs": "heavy",
+      "appendage": "none"
+    },
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "mire_tusker": {
+    "sheet": "mire_tusker.png",
+    "seed": 505,
+    "parts": {
+      "body": "boar",
+      "head": "horned",
+      "tail": "plume",
+      "legs": "lean",
+      "appendage": "antlers"
+    },
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "dusk_stalker": {
+    "sheet": "dusk_stalker.png",
+    "seed": 606,
+    "parts": {
+      "body": "hound",
+      "head": "horned",
+      "tail": "whip",
+      "legs": "heavy",
+      "appendage": "antlers"
+    },
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  }
+}

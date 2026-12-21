@@ -1,0 +1,90 @@
+{
+  "wolf": {
+    "sheet": "wolf.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "fox": {
+    "sheet": "fox.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "deer": {
+    "sheet": "deer.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "stag": {
+    "sheet": "stag.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "boar": {
+    "sheet": "boar.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  },
+  "pig": {
+    "sheet": "pig.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 1
+  },
+  "rabbit": {
+    "sheet": "rabbit.png",
+    "gait": "hop",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 1
+  },
+  "bear": {
+    "sheet": "bear.png",
+    "gait": "trot",
+    "frame_w": 48,
+    "frame_h": 48,
+    "directions": 8,
+    "walk_frames": 4,
+    "anchor_x": 24,
+    "anchor_y": 44,
+    "duplicate_frames": 0
+  }
+}

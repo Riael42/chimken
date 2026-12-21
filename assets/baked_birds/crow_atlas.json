@@ -1,0 +1,92 @@
+{
+  "sheet": "crow_sheet.png",
+  "props_sheet": "crow_props.png",
+  "frame_w": 32,
+  "frame_h": 32,
+  "directions": 8,
+  "total_frames": 58,
+  "anchor_x": 16,
+  "anchor_y": 30,
+  "clips": {
+    "perched_idle": {
+      "start_frame": 0,
+      "frames": 4,
+      "loop": true
+    },
+    "perched_to_walk": {
+      "start_frame": 4,
+      "frames": 3,
+      "loop": false
+    },
+    "walking": {
+      "start_frame": 7,
+      "frames": 4,
+      "loop": true
+    },
+    "walk_to_perched": {
+      "start_frame": 11,
+      "frames": 3,
+      "loop": false
+    },
+    "perched_to_sit": {
+      "start_frame": 14,
+      "frames": 3,
+      "loop": false
+    },
+    "sitting_idle": {
+      "start_frame": 17,
+      "frames": 6,
+      "loop": true
+    },
+    "sit_to_lay": {
+      "start_frame": 23,
+      "frames": 3,
+      "loop": false
+    },
+    "laying_idle": {
+      "start_frame": 26,
+      "frames": 6,
+      "loop": true
+    },
+    "lay_to_sit": {
+      "start_frame": 32,
+      "frames": 3,
+      "loop": false
+    },
+    "sit_to_perched": {
+      "start_frame": 35,
+      "frames": 3,
+      "loop": false
+    },
+    "perched_to_eat": {
+      "start_frame": 38,
+      "frames": 2,
+      "loop": false
+    },
+    "eating": {
+      "start_frame": 40,
+      "frames": 4,
+      "loop": true
+    },
+    "eat_to_perched": {
+      "start_frame": 44,
+      "frames": 2,
+      "loop": false
+    },
+    "takeoff": {
+      "start_frame": 46,
+      "frames": 4,
+      "loop": false
+    },
+    "flying": {
+      "start_frame": 50,
+      "frames": 4,
+      "loop": true
+    },
+    "landing": {
+      "start_frame": 54,
+      "frames": 4,
+      "loop": false
+    }
+  }
+}

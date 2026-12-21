@@ -1,0 +1,74 @@
+{
+  "human": {
+    "sheet": "human.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "elf": {
+    "sheet": "elf.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "goblin": {
+    "sheet": "goblin.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "skaven": {
+    "sheet": "skaven.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "orc": {
+    "sheet": "orc.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "ogre": {
+    "sheet": "ogre.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "pigman": {
+    "sheet": "pigman.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  },
+  "hobgoblin": {
+    "sheet": "hobgoblin.png",
+    "frame_w": 32,
+    "frame_h": 32,
+    "directions": 8,
+    "frames": 4,
+    "anchor_x": 16,
+    "anchor_y": 30
+  }
+}
